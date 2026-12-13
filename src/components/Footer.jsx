@@ -1,6 +1,6 @@
 import { Link } from "react-router-dom";
 import { FaFacebookF, FaGithub, FaLinkedinIn, FaYoutube } from "react-icons/fa6";
-import data from "../data/data.json";
+import data from "../data/blog-posts.json";
 
 const socialClass =
   "grid size-11 place-items-center rounded-xl border border-line bg-card text-lg transition hover:border-primary hover:bg-primary hover:text-white";

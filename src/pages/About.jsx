@@ -4,7 +4,7 @@ import {
   FaBullseye, FaBolt, FaHandshake, FaSyncAlt,
   FaLinkedinIn, FaGithub, FaEnvelope,
 } from "react-icons/fa";
-import data from "../data/data.json";
+import data from "../data/blog-posts.json";
 
 const values = [
   { icon: <FaBullseye />, title: "الجودة أولاً", text: "محتوى مدروس ومكتوب بخبرة" },
@@ -74,7 +74,7 @@ export default function About() {
 
       <section className="mb-20">
         <div className="mx-auto max-w-[420px] rounded-[20px] border border-line bg-card px-5 pb-7 pt-9 text-center">
-          <img src={owner.avatar} alt={owner.name} className="mx-auto mb-5 size-[140px] rounded-full border-4 border-primary object-cover" />
+          <img src={import.meta.env.BASE_URL + owner.avatar} alt={owner.name} className="mx-auto mb-5 size-[140px] rounded-full border-4 border-primary object-cover" />
           <h3 className="mb-1 text-[22px] font-bold">{owner.name}</h3>
           <p className="mb-2 text-primary">{owner.role}</p>
           <p className="mb-5 text-muted" dir="ltr">{siteInfo.phone}</p>

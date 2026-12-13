@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import data from "../data/data.json";
+import data from "../data/blog-posts.json";
 import { FaRegFrown, FaHome, FaRegNewspaper } from "react-icons/fa";
 
 export default function NotFound() {

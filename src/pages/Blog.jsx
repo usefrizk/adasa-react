@@ -1,8 +1,8 @@
 import { useSearchParams } from "react-router-dom";
 import { FaSearch, FaThLarge, FaList } from "react-icons/fa";
-import data from "../data/data.json";
-import PostCard from "../Components/PostCard";
-import Pagination from "../Components/Pagination";
+import data from "../data/blog-posts.json";
+import PostCard from "../components/PostCard";
+import Pagination from "../components/Pagination";
 
 const PER_PAGE = 6;
 const pill = (active) =>

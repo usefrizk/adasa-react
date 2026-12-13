@@ -1,7 +1,7 @@
 import { NavLink, Link } from "react-router-dom";
 import { FiSearch } from "react-icons/fi";
-import data from "../data/data.json";
-import logo from "../assets/logo-GdqARQRt.png";
+import data from "../data/blog-posts.json";
+import logo from "../assets/blog-logo.png";
 
 const linkClass = ({ isActive }) =>
   `rounded-full px-3 py-2 text-sm font-medium transition sm:px-6 sm:py-2.5 sm:text-base ${

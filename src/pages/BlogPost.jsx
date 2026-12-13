@@ -5,9 +5,9 @@ import {
   FaWhatsapp, FaLinkedinIn, FaArrowLeft,
 } from "react-icons/fa";
 import { FaXTwitter } from "react-icons/fa6";
-import data from "../data/data.json";
+import data from "../data/blog-posts.json";
 import NotFound from "./NotFound";
-import PostCard from "../Components/PostCard";
+import PostCard from "../components/PostCard";
 
 const boxClass = "rounded-[20px] border border-line bg-card p-6";
 const boxTitle = "mb-5 flex items-center gap-3.5 text-xl font-bold";
@@ -16,7 +16,7 @@ const iconBox =
 const shareBtn =
   "grid size-[46px] cursor-pointer place-items-center rounded-xl border border-line bg-[#0f0f0f] text-lg text-muted transition hover:border-primary hover:bg-primary hover:text-white";
 
-export default function BlogDetails() {
+export default function BlogPost() {
   const { slug } = useParams();
   const post = data.posts.find((p) => p.slug === slug);
 
@@ -74,7 +74,7 @@ export default function BlogDetails() {
 
           <div className="flex items-center gap-3.5 rounded-[20px] border border-line bg-card/70 px-5 py-3 backdrop-blur-sm">
             <img
-              src={post.author.avatar}
+              src={import.meta.env.BASE_URL + post.author.avatar}
               alt={post.author.name}
               className="size-[52px] rounded-full border-2 border-primary object-cover"
             />
@@ -137,7 +137,7 @@ export default function BlogDetails() {
 
           <div className={`${boxClass} mt-7 flex flex-col items-center gap-6 text-center sm:flex-row sm:text-start`}>
             <img
-              src={post.author.avatar}
+              src={import.meta.env.BASE_URL + post.author.avatar}
               alt={post.author.name}
               className="size-[110px] shrink-0 rounded-[20px] border-[3px] border-primary/40 object-cover"
             />

@@ -4,9 +4,9 @@ import {
   FaSun, FaUser, FaMountain, FaSlidersH, FaCamera,
   FaStar, FaArrowLeft,
 } from "react-icons/fa";
-import data from "../data/data.json";
-import PostCard from "../Components/PostCard";
-import Newsletter from "../Components/Newsletter";
+import data from "../data/blog-posts.json";
+import PostCard from "../components/PostCard";
+import Newsletter from "../components/Newsletter";
 
 const categoryIcons = {
   "إضاءة": <FaSun />,
